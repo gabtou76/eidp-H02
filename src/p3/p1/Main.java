@@ -1,4 +1,4 @@
-package november_10.p1;
+package p3.p1;
 
 import java.util.concurrent.ThreadLocalRandom;
 

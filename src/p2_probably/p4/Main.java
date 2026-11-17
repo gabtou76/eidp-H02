@@ -1,4 +1,4 @@
-package p4;
+package p2_probably.p4;
 
 import java.util.Scanner;
 

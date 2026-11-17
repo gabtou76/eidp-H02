@@ -1,4 +1,4 @@
-package november_10.p2;
+package p3.p2;
 
 public class Main {
     public static void main(String[] args) {

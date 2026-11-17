@@ -1,4 +1,4 @@
-package h2;
+package h1_probably.h2;
 
 public class Main {
     public static void main(String[] args) {

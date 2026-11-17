@@ -1,4 +1,4 @@
-package p2;
+package p2_probably.p2;
 
 public class Main {
     public static void main(String[] args) {
